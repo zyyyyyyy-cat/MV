@@ -1,6 +1,0 @@
-__pycache__/
-*.py[cod]
-logs/
-*.pth
-*.pt
-.DS_Store
